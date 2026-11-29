@@ -1,66 +1,6 @@
 {
- "updated": "2026-11-28T15:08+00:00",
+ "updated": "2026-11-29T15:10+00:00",
  "sessions": [
-  {
-   "date": "2026-11-28",
-   "time": "15:00",
-   "title": "O Aventureiro + Um Carro do Pior + O Aeronauta",
-   "year": "",
-   "note": "Sábados em Família",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/185618-sabados_em_familia_o_aventureiro_um_carro_do_pior_o_aeronauta-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "0b78a9a3bd",
-   "film": "o aventureiro um carro do pior o aeronauta"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "16:00",
-   "title": "Notre Paradis",
-   "year": "",
-   "note": "Paulo Branco",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188264-paulo_branco_notre_paradis-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "b0a7675be5",
-   "film": "notre paradis"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "18:00",
-   "title": "A Vingança de uma Mulher",
-   "year": "",
-   "note": "Rita Azevedo Gomes",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188141-rita_azevedo_gomes_a_vinganca_de_uma_mulher-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "21e198a765",
-   "film": "a vinganca de uma mulher"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "19:30",
-   "title": "Magnificient Doll",
-   "year": "",
-   "note": "Frank Borzage",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188228-frank_borzage_magnificient_doll-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "b6aafbdae2",
-   "film": "magnificient doll"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "21:30",
-   "title": "Les Anges Du Péché",
-   "year": "",
-   "note": "Rita Azevedo Gomes",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188143-rita_azevedo_gomes_les_anges_du_peche-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "09603f2874",
-   "film": "les anges du peche"
-  },
   {
    "date": "2026-11-30",
    "time": "15:30",
