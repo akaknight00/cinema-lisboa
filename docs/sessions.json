@@ -1,42 +1,6 @@
 {
- "updated": "2026-11-30T18:31+00:00",
+ "updated": "2026-12-02T01:23+00:00",
  "sessions": [
-  {
-   "date": "2026-11-30",
-   "time": "19:00",
-   "title": "Okraina",
-   "year": "",
-   "note": "Rita Azevedo Gomes",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188083-rita_azevedo_gomes_okraina-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "b49fcac9ea",
-   "film": "okraina"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "19:30",
-   "title": "KM 224",
-   "year": "",
-   "note": "Paulo Branco",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188268-paulo_branco_km_224-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "c6fdbd0572",
-   "film": "km 224"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "21:30",
-   "title": "Agora, Aqui",
-   "year": "",
-   "note": "Ante-Estreias",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/188277-ante_estreias_agora_aqui-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "8d9a7ba7e0",
-   "film": "agora aqui"
-  },
   {
    "date": "2026-12-02",
    "time": "15:30",
