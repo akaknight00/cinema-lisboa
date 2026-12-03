@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-02T01:23+00:00",
+ "updated": "2026-12-03T06:23+00:00",
  "sessions": [
-  {
-   "date": "2026-12-02",
-   "time": "15:30",
-   "title": "MAGNIFICENT DOLL",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189655-frank_borzage_magnificent_doll-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "babe82c117",
-   "film": "magnificent doll"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "19:00",
-   "title": "ARIGATO-SAN",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189722-hiroshi_shimizu_arigato_san-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "138b0880da",
-   "film": "arigato san"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "19:30",
-   "title": "THEY HAD TO SEE PARIS",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189657-frank_borzage_they_had_to_see_paris-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "247c550eda",
-   "film": "they had to see paris"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "21:30",
-   "title": "THE TERRITORY",
-   "year": "",
-   "note": "PAULO BRANCO",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189859-paulo_branco_the_territory-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "bb4f508c47",
-   "film": "the territory"
-  },
   {
    "date": "2026-12-03",
    "time": "15:30",
