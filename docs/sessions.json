@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-03T06:23+00:00",
+ "updated": "2026-12-04T14:23+00:00",
  "sessions": [
-  {
-   "date": "2026-12-03",
-   "time": "15:30",
-   "title": "TILL WE MEET AGAIN",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189815-frank_borzage_till_we_meet_again-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "790e221db4",
-   "film": "till we meet again"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "19:00",
-   "title": "MORI NO KAJIYA | FUE NO SHIRATAMA",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189725-hiroshi_shimizu_mori_no_kajiya_fue_no_shiratama-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "39de93b4b9",
-   "film": "mori no kajiya fue no shiratama"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "19:30",
-   "title": "CURTAS-METRAGENS",
-   "year": "",
-   "note": "ANIM, 30 ANOS",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189893-anim_30_anos_curtas_metragens-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "d3034b1022",
-   "film": "curtas metragens"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "21:45",
-   "title": "WHITE NIGHTS",
-   "year": "",
-   "note": "INSHADOW",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189846-inshadow_white_nights-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "162b048d20",
-   "film": "white nights"
-  },
   {
    "date": "2026-12-04",
    "time": "15:30",
