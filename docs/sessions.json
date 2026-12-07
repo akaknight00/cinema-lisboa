@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-06T15:19+00:00",
+ "updated": "2026-12-07T18:36+00:00",
  "sessions": [
-  {
-   "date": "2026-12-07",
-   "time": "15:30",
-   "title": "THEY HAD TO SEE PARIS",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189787-frank_borzage_they_had_to_see_paris-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "927bc7621b",
-   "film": "they had to see paris"
-  },
   {
    "date": "2026-12-07",
    "time": "19:00",
@@ -600,18 +588,6 @@
    "source": "cinemateca-bol",
    "id": "27ec8c15d8",
    "film": "kanzashi"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "21:00",
-   "title": "PEIXE LUA",
-   "year": "",
-   "note": "PAULO BRANCO",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189883-paulo_branco_peixe_lua-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "d6d2066c6c",
-   "film": "peixe lua"
   },
   {
    "date": "2026-12-22",
