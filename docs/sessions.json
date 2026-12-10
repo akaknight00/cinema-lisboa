@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-09T20:02+00:00",
+ "updated": "2026-12-10T22:00+00:00",
  "sessions": [
-  {
-   "date": "2026-12-09",
-   "time": "21:30",
-   "title": "THE GOOD PROVIDER | THE PRIDE OF PALOMAR",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189795-frank_borzage_the_good_provider_the_pride_of_palomar-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "f84a583987",
-   "film": "the good provider the pride of palomar"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:30",
-   "title": "SONG O’MY HEART",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189792-frank_borzage_song_o_my_heart-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "8ba15bbf27",
-   "film": "song o my heart"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "18:00",
-   "title": "CONVERSA COM ALEXANDER KLUGE | DER ZIRKUS KOMMT IN D",
-   "year": "",
-   "note": "ALEXANDER KLUGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189856-alexander_kluge_conversa_com_alexander_kluge_der_zirkus_kommt_in_d-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "6d88728cc4",
-   "film": "conversa com alexander kluge der zirkus kommt in d"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "19:30",
-   "title": "STRANDED",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189797-frank_borzage_stranded-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "e5b1a9d420",
-   "film": "stranded"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "21:30",
-   "title": "THE VALLEY OF SILENT MEN",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189799-frank_borzage_the_valley_of_silent_men-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "f60a1318de",
-   "film": "the valley of silent men"
-  },
   {
    "date": "2026-12-11",
    "time": "16:30",
@@ -732,6 +672,150 @@
    "source": "cinemateca-bol",
    "id": "0681f450ae",
    "film": "being there"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "15:00",
+   "title": "&#34;CRIANÇAS AO VENTO&#34;",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190958-sabados_em_familia_criancas_ao_vento-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "b60c0f9bfa",
+   "film": "34 criancas ao vento 34"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "15:00",
+   "title": "TOSQUIA DE OVELHAS NO PAÚL DA SERRA | LOBO E CÃO",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190961-sabados_em_familia_tosquia_de_ovelhas_no_paul_da_serra_lobo_e_cao-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "e934b0ab15",
+   "film": "tosquia de ovelhas no paul da serra lobo e cao"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "15:00",
+   "title": "RATATUI",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190962-sabados_em_familia_ratatui-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "eeb37e5183",
+   "film": "ratatui"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "15:00",
+   "title": "O PAI TIRANO",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190964-sabados_em_familia_o_pai_tirano-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "17aaf568aa",
+   "film": "o pai tirano"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "15:00",
+   "title": "UM MONSTRO EM PARIS",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190966-sabados_em_familia_um_monstro_em_paris-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "6906d75b4e",
+   "film": "um monstro em paris"
+  },
+  {
+   "date": "2027-02-13",
+   "time": "15:00",
+   "title": "HANAMI",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190967-sabados_em_familia_hanami-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "bd0097151c",
+   "film": "hanami"
+  },
+  {
+   "date": "2027-02-20",
+   "time": "15:00",
+   "title": "LADRÕES DE BICICLETAS",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190968-sabados_em_familia_ladroes_de_bicicletas-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "7e7f2f6516",
+   "film": "ladroes de bicicletas"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "15:00",
+   "title": "&#34;A MIMOSA MIMADA&#34;",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190970-sabados_em_familia_a_mimosa_mimada-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "090690ce64",
+   "film": "34 a mimosa mimada 34"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "15:00",
+   "title": "COLECIONADORES DE RARIDADES | CURTAS-METRAGENS SO",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190971-sabados_em_familia_colecionadores_de_raridades_curtas_metragens_so-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "a66d9f0826",
+   "film": "colecionadores de raridades curtas metragens so"
+  },
+  {
+   "date": "2027-03-13",
+   "time": "15:00",
+   "title": "&#34;O CASTELO DOS MACACOS&#34;",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190972-sabados_em_familia_o_castelo_dos_macacos-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "b321834967",
+   "film": "34 o castelo dos macacos 34"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "15:00",
+   "title": "&#34;UM BARCO NO JARDIM&#34;",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190973-sabados_em_familia_um_barco_no_jardim-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "3661450f1e",
+   "film": "34 um barco no jardim 34"
+  },
+  {
+   "date": "2027-03-27",
+   "time": "15:00",
+   "title": "ZAZIE NO METRO",
+   "year": "",
+   "note": "SÁBADOS EM FAMÍLIA",
+   "url": "https://www.bol.pt/Comprar/Bilhetes/190974-sabados_em_familia_zazie_no_metro-cinemateca/",
+   "venue": "Cinemateca",
+   "source": "cinemateca-bol",
+   "id": "66ac653c3c",
+   "film": "zazie no metro"
   }
  ]
 }
