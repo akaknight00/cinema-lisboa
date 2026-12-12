@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-11T22:56+00:00",
+ "updated": "2026-12-12T21:40+00:00",
  "sessions": [
-  {
-   "date": "2026-12-12",
-   "time": "15:00",
-   "title": "Winnie The Pooh",
-   "year": "",
-   "note": "Sábados em Família",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/185621-sabados_em_familia_winnie_the_pooh-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "f3a100fb09",
-   "film": "winnie the pooh"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "18:00",
-   "title": "NANATSU NO UMI, ZENPEN: SHOJO-HEN | NANATSU NO UMI",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189743-hiroshi_shimizu_nanatsu_no_umi_zenpen_shojo_hen_nanatsu_no_umi-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "0170154e53",
-   "film": "nanatsu no umi zenpen shojo hen nanatsu no umi"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "19:30",
-   "title": "LILIOM",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189804-frank_borzage_liliom-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "7173b76b88",
-   "film": "liliom"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "21:30",
-   "title": "CHELOVEK S KINOAPPARATOM",
-   "year": "",
-   "note": "VIAGEM AO FIM DO MUDO",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189891-viagem_ao_fim_do_mudo_chelovek_s_kinoapparatom-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "1089fa0549",
-   "film": "chelovek s kinoapparatom"
-  },
   {
    "date": "2026-12-14",
    "time": "15:30",
