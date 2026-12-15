@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-13T20:58+00:00",
+ "updated": "2026-12-15T00:43+00:00",
  "sessions": [
-  {
-   "date": "2026-12-14",
-   "time": "15:30",
-   "title": "LILIOM",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189806-frank_borzage_liliom-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "bdff4c80ec",
-   "film": "liliom"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "19:00",
-   "title": "TOKYO NO EIYU",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189746-hiroshi_shimizu_tokyo_no_eiyu-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "80a0c07150",
-   "film": "tokyo no eiyu"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "19:30",
-   "title": "SHIPMATES FOREVER",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189807-frank_borzage_shipmates_forever-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "b67012267c",
-   "film": "shipmates forever"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:30",
-   "title": "RESTOS DO VENTO",
-   "year": "",
-   "note": "PAULO BRANCO",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189868-paulo_branco_restos_do_vento-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "b986ea14f6",
-   "film": "restos do vento"
-  },
   {
    "date": "2026-12-15",
    "time": "15:30",
