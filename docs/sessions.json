@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-18T12:03+00:00",
+ "updated": "2026-12-19T11:34+00:00",
  "sessions": [
-  {
-   "date": "2026-12-18",
-   "time": "15:30",
-   "title": "STRANDED",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189798-frank_borzage_stranded-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "3c7dbca0b5",
-   "film": "stranded"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:00",
-   "title": "KATEI NIKKI",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189758-hiroshi_shimizu_katei_nikki-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "2c0df27abb",
-   "film": "katei nikki"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:30",
-   "title": "LINHAS DE WELLINGTON",
-   "year": "",
-   "note": "PAULO BRANCO",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189877-paulo_branco_linhas_de_wellington-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "30d7fd532f",
-   "film": "linhas de wellington"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "21:30",
-   "title": "ANMA TO ONNA",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189764-hiroshi_shimizu_anma_to_onna-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "945b66d064",
-   "film": "anma to onna"
-  },
   {
    "date": "2026-12-19",
    "time": "15:00",
