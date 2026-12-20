@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-19T11:34+00:00",
+ "updated": "2026-12-20T11:42+00:00",
  "sessions": [
-  {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "title": "Serenata à Chuva",
-   "year": "",
-   "note": "Sábados em Família",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/185623-sabados_em_familia_serenata_a_chuva-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "0dbb644b9a",
-   "film": "serenata a chuva"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "18:00",
-   "title": "KODOMO NO SHIKI: HARU-NATSU NO MAKI | KODOMO NO SHIK",
-   "year": "",
-   "note": "HIROSHI SHIMIZU",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189769-hiroshi_shimizu_kodomo_no_shiki_haru_natsu_no_maki_kodomo_no_shik-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "f92c3897ae",
-   "film": "kodomo no shiki haru natsu no maki kodomo no shik"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:30",
-   "title": "LIVING ON VELVET",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189801-frank_borzage_living_on_velvet-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "bbb4a5c941",
-   "film": "living on velvet"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "21:30",
-   "title": "THE SONG OF LOVE",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189822-frank_borzage_the_song_of_love-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "4d5d21fdac",
-   "film": "the song of love"
-  },
   {
    "date": "2026-12-21",
    "time": "15:30",
