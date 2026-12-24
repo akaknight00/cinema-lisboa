@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-23T13:11+00:00",
+ "updated": "2026-12-24T13:20+00:00",
  "sessions": [
-  {
-   "date": "2026-12-23",
-   "time": "15:30",
-   "title": "SHIPMATES FOREVER",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189809-frank_borzage_shipmates_forever-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "d319bd3c79",
-   "film": "shipmates forever"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:00",
-   "title": "VIAGEM AO FIM DO MUDO | LUCKY STAR",
-   "year": "",
-   "note": "FRANK BORZAGE",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189826-frank_borzage_viagem_ao_fim_do_mudo_lucky_star-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "38f42f90a2",
-   "film": "viagem ao fim do mudo lucky star"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:30",
-   "title": "SEN NOCI SVATOJANSKE",
-   "year": "",
-   "note": "LINHA DE SOMBRA",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189896-linha_de_sombra_sen_noci_svatojanske-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "eeec82508f",
-   "film": "sen noci svatojanske"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "21:30",
-   "title": "BULLETS OVER BROADWAY",
-   "year": "",
-   "note": "O QUE QUERO VER",
-   "url": "https://www.bol.pt/Comprar/Bilhetes/189899-o_que_quero_ver_bullets_over_broadway-cinemateca/",
-   "venue": "Cinemateca",
-   "source": "cinemateca-bol",
-   "id": "6ab05279d2",
-   "film": "bullets over broadway"
-  },
   {
    "date": "2026-12-28",
    "time": "15:30",
